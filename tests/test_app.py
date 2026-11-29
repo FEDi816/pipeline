@@ -1,3 +1,4 @@
+from app import app, addition, division, traitement_demo
 import pytest
 from app import app, addition, division
 
@@ -30,21 +31,18 @@ def test_route_version():
     assert client.get("/version").get_json() == {"version": "2.0"}
 
 
-from app import traitement_demo
 
 
 def test_traitement_demo():
     assert traitement_demo([1, -2, 0]) == [2, 2, 0]
 
 
-from app import traitement_demo
 
 
 def test_traitement_demo():
     assert traitement_demo([1, -2, 0]) == [2, 2, 0]
 
 
-from app import traitement_demo
 
 
 def test_traitement_demo():
