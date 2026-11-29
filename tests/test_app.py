@@ -42,3 +42,10 @@ from app import traitement_demo
 
 def test_traitement_demo():
     assert traitement_demo([1, -2, 0]) == [2, 2, 0]
+
+
+from app import traitement_demo
+
+
+def test_traitement_demo():
+    assert traitement_demo([1, -2, 0]) == [2, 2, 0]
