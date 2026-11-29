@@ -38,3 +38,15 @@ def fonction_test(x):
 
 def fonction_test(x):
     return x * 2
+
+
+def traitement_demo(valeurs):
+    resultat = []
+    for valeur in valeurs:
+        if valeur > 0:
+            resultat.append(valeur * 2)
+        elif valeur < 0:
+            resultat.append(-valeur)
+        else:
+            resultat.append(0)
+    return resultat
