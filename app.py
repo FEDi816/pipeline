@@ -44,3 +44,19 @@ def traitement_demo(valeurs):
         else:
             resultat.append(0)
     return resultat
+
+
+def statistiques_demo(valeurs):
+    if not valeurs:
+        return None
+    minimum = valeurs[0]
+    maximum = valeurs[0]
+    somme = 0
+    for valeur in valeurs:
+        somme += valeur
+        if valeur < minimum:
+            minimum = valeur
+        if valeur > maximum:
+            maximum = valeur
+    moyenne = somme / len(valeurs)
+    return {"min": minimum, "max": maximum, "somme": somme, "moyenne": moyenne}
