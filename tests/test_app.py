@@ -39,3 +39,14 @@ def test_statistiques_demo():
 
 def test_statistiques_demo_vide():
     assert statistiques_demo([]) is None
+
+
+from app import statistiques_demo
+
+
+def test_statistiques_demo():
+    assert statistiques_demo([3, 1, 5]) == {"min": 1, "max": 5, "somme": 9, "moyenne": 3.0}
+
+
+def test_statistiques_demo_vide():
+    assert statistiques_demo([]) is None
