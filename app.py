@@ -54,3 +54,15 @@ def traitement_demo(valeurs):
         else:
             resultat.append(0)
     return resultat
+
+
+def traitement_demo(valeurs):
+    resultat = []
+    for valeur in valeurs:
+        if valeur > 0:
+            resultat.append(valeur * 2)
+        elif valeur < 0:
+            resultat.append(-valeur)
+        else:
+            resultat.append(0)
+    return resultat
