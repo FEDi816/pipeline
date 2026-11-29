@@ -30,35 +30,3 @@ def version():
 
 if __name__ == "__main__":  # pragma: no cover
     app.run(port=8080)
-
-
-def fonction_test(x):
-    return x * 2
-
-
-def fonction_test(x):
-    return x * 2
-
-
-def traitement_demo(valeurs):
-    resultat = []
-    for valeur in valeurs:
-        if valeur > 0:
-            resultat.append(valeur * 2)
-        elif valeur < 0:
-            resultat.append(-valeur)
-        else:
-            resultat.append(0)
-    return resultat
-
-
-def traitement_demo(valeurs):
-    resultat = []
-    for valeur in valeurs:
-        if valeur > 0:
-            resultat.append(valeur * 2)
-        elif valeur < 0:
-            resultat.append(-valeur)
-        else:
-            resultat.append(0)
-    return resultat
