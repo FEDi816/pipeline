@@ -34,3 +34,7 @@ if __name__ == "__main__":  # pragma: no cover
 
 def fonction_test(x):
     return x * 2
+
+
+def fonction_test(x):
+    return x * 2
