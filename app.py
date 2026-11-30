@@ -28,26 +28,10 @@ def version():
     return {"version": "2.0"}
 
 
-if __name__ == "__main__":  # pragma: no cover
-    app.run(port=8080)
-
-
-
-
-def doublon_a(valeurs):
-    resultat = []
-    for valeur in valeurs:
-        if valeur > 0:
-            resultat.append(valeur * 2)
-        elif valeur < 0:
-            resultat.append(-valeur)
-        else:
-            resultat.append(0)
-    return resultat
-
-
-
-
 @app.route("/statut")
 def statut():
     return {"statut": "en ligne"}
+
+
+if __name__ == "__main__":  # pragma: no cover
+    app.run(port=8080)
