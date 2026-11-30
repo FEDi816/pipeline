@@ -35,17 +35,3 @@ def statut():
 
 if __name__ == "__main__":  # pragma: no cover
     app.run(port=8080)
-
-
-def doublon_a(valeurs):
-    resultat = []
-    for valeur in valeurs:
-        if valeur > 0:
-            resultat.append(valeur * 2)
-        elif valeur < 0:
-            resultat.append(-valeur)
-        else:
-            resultat.append(0)
-    return resultat
-
-
