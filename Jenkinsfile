@@ -2,8 +2,9 @@ pipeline {
     agent any
 
     environment {
-        APP_NAME = 'pipeline'
-        APP_PORT = '8081'
+        APP_NAME       = 'fedijlassii/pipeline'
+        CONTAINER_NAME = 'pipeline'
+        APP_PORT       = '8081'
     }
 
     triggers {
@@ -57,14 +58,28 @@ pipeline {
             }
         }
 
-        stage('6. Déploiement local') {
+        stage('6. Publication Docker Hub') {
+            steps {
+                withCredentials([usernamePassword(credentialsId: 'dockerhub-creds',
+                                                  usernameVariable: 'DH_USER',
+                                                  passwordVariable: 'DH_PASS')]) {
+                    sh '''
+                        echo "$DH_PASS" | docker login -u "$DH_USER" --password-stdin
+                        docker push ${APP_NAME}:${BUILD_NUMBER}
+                        docker push ${APP_NAME}:latest
+                    '''
+                }
+            }
+        }
+
+        stage('7. Déploiement local') {
             steps {
                 sh '''
-                    docker rm -f ${APP_NAME} || true
-                    docker run -d --name ${APP_NAME} -p ${APP_PORT}:8080 ${APP_NAME}:latest
+                    docker rm -f ${CONTAINER_NAME} || true
+                    docker run -d --name ${CONTAINER_NAME} -p ${APP_PORT}:8080 ${APP_NAME}:latest
                     sleep 3
                     curl -f http://localhost:${APP_PORT}/
-                '''
+               '''
             }
         }
     }
