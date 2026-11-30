@@ -4,3 +4,4 @@ __pycache__/
 coverage.xml
 .scannerwork/
 .coverage
+deployment.yaml
