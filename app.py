@@ -46,3 +46,8 @@ def doublon_a(valeurs):
     return resultat
 
 
+
+
+@app.route("/statut")
+def statut():
+    return {"statut": "en ligne"}
