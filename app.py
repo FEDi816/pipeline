@@ -49,37 +49,3 @@ def doublon_a(valeurs):
     return resultat
 
 
-def doublon_b(valeurs):
-    resultat = []
-    for valeur in valeurs:
-        if valeur > 0:
-            resultat.append(valeur * 2)
-        elif valeur < 0:
-            resultat.append(-valeur)
-        else:
-            resultat.append(0)
-    return resultat
-
-
-def doublon_a(valeurs):
-    resultat = []
-    for valeur in valeurs:
-        if valeur > 0:
-            resultat.append(valeur * 2)
-        elif valeur < 0:
-            resultat.append(-valeur)
-        else:
-            resultat.append(0)
-    return resultat
-
-
-def doublon_b(valeurs):
-    resultat = []
-    for valeur in valeurs:
-        if valeur > 0:
-            resultat.append(valeur * 2)
-        elif valeur < 0:
-            resultat.append(-valeur)
-        else:
-            resultat.append(0)
-    return resultat
